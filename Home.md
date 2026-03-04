@@ -167,7 +167,6 @@ Context actions include:
 - Read Later
 - Mark Unread
 - Copy Link
-- Open in new window
 
 ## 8. Important Feeds and Notifications
 
