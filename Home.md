@@ -87,7 +87,7 @@ The main window is built for quick scanning:
 
 - **Top bar**
   - `Manage Feeds`
-  - `Help` menu (content/help, update check, about)
+  - `Help` menu (content (Help), Keyboard shortcuts, update check, about)
   - `Settings`
   - keyword filter
   - `Refresh`
@@ -138,6 +138,8 @@ Live mode supports short intervals (for example 60s, 30s, 10s):
 - 30s: aggressive
 - 10s: higher load and higher timeout/rate-limit risk
 
+**Notifications only work with Live Refresh**
+
 Live refresh runs updates in the background to reduce UI disruption.
 
 ## 7. Reading Articles
@@ -157,7 +159,7 @@ Reader Mode extracts cleaner article text and reduces page clutter.
 
 ### Open article in separate window
 
-- Open selected article in a dedicated window.
+- Double click on an article to open it in a separate window.
 
 ### Article actions
 
@@ -174,6 +176,8 @@ Important notifications are generated for new items that match your important cr
 
 - Feed is marked as **Important**, or
 - item matches configured important keywords.
+
+**Notifications only work with Live Refresh**
 
 ### Latest Important Feeds window
 
