@@ -520,15 +520,22 @@ Notes:
 
 ### Slow refresh spikes
 
-- Cause is often a few slow/unresponsive feeds.
-- Increase timeout balance by reducing aggressive refresh intervals.
-- Disable problematic feeds temporarily to isolate.
+- Usually caused by a few slow feeds.
+- Increase refresh interval or disable problematic feeds.
+- Keep Live Refresh at 60s for stable operation.
 
-### Reader Mode shows limited content
+### Reader Mode incomplete content
 
-- Some sites block extraction behind consent/cookie walls.
-- Open original article if extraction is incomplete.
+- Some websites block extraction behind cookie/consent walls.
+- You can use **Show Content** to read the page inside the app instead of opening your default external browser.
+- Or use **Open Original** if reader extraction is limited.(will open your default external browser)
 
-### Notifications not opening article
+### Notifications missing or not opening article
 
-- Ensure notifications are allowed for the app in Windows Settings.
+- Ensure **Desktop notifications for important items** is enabled in app **Settings**.
+- Check Windows notifications are enabled for the app.
+- Verify app identity/shortcut was created by launching from your normal app folder.
+- Restart app once after updates if toast behavior looks inconsistent.
+- On some Windows 10 systems, clicking a toast may not always open the article directly.
+- Fallback: open **Latest Important Feeds** with **Ctrl+I** and open the article from there.
+
