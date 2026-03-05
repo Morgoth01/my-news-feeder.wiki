@@ -1,4 +1,4 @@
-> Version status: This page documents My News Feeder 3.0 (pre-release, not yet publicly released).
+> Version status: This page documents My News Feeder 3.0.
 
 # My News Feeder Wiki
 
